@@ -1,0 +1,7 @@
+{
+  "name": "typemaster-platinum",
+  "version": "2.0.0",
+  "description": "TypeMaster Platinum - learn to type in the foundry",
+  "main": "main.js",
+  "license": "ISC"
+}

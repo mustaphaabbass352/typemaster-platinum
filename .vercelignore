@@ -1,0 +1,6 @@
+node_modules
+dist
+TypeMaster Platinum 2
+*.zip
+.claude
+tests

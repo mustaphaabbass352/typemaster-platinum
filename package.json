@@ -1,25 +1,28 @@
 {
-  "name": "typemaster-platinum",
-  "version": "1.0.0",
-  "description": "TypeMaster Platinum",
-  "main": "main.js",
+  "name": "typemaster-platinum-build",
+  "private": true,
+  "version": "2.0.0",
   "scripts": {
-    "start": "electron .",
-    "build": "electron-builder"
+    "test": "node --test \"tests/*.test.js\"",
+    "dist": "electron-builder --win nsis --x64 --publish never"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "devDependencies": {
-    "electron": "^41.3.0",
-    "electron-builder": "^26.15.3"
+    "electron-builder": "26.18.0"
   },
   "build": {
     "appId": "com.typemaster.platinum",
     "productName": "TypeMaster Platinum",
-    "win": {
-      "target": "nsis"
+    "copyright": "Copyright © 2027 TypeMaster Platinum",
+    "electronVersion": "44.3.0",
+    "directories": { "app": "app", "output": "dist" },
+    "files": ["**/*"],
+    "publish": null,
+    "win": { "target": "nsis", "icon": "app/img/icon.png" },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "artifactName": "TypeMaster-Platinum-Setup.${ext}"
     }
   }
 }

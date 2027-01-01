@@ -1,4 +1,7 @@
-.vercel
-node_modules
-dist
-win-unpacked
+node_modules/
+dist/
+TypeMaster Platinum 2/
+*.zip
+.claude/
+.vercel/
+site/play/
